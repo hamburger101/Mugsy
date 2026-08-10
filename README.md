@@ -9,6 +9,7 @@ Option A: Install via Universal-Updater (Recommended)
 2. Search for Mugsy in the Games section.
 3. Select your preferred build target (Mugsy.cia for HOME Menu or Mugsy.3dsx for Homebrew Launcher).
 4. Confirm download and install.
+
 Option B: Install via SD Card & FBI
 1. Download Mugsy.cia from the latest GitHub release.
 2. Copy Mugsy.cia to the cias folder on your SD card.
